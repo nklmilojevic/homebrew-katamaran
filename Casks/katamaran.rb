@@ -1,6 +1,6 @@
 cask "katamaran" do
-  version "0.12.3"
-  sha256 "9e6742160254389b24c6aa03cbfee5dca23eabbf593aa4f3edc446deaa464356"
+  version "0.13.0"
+  sha256 "b8db1f5e11a978d1a89f19f98deec55365485cd2e56420d1f24de8a03d73d535"
 
   url "https://github.com/nklmilojevic/katamaran/releases/download/v#{version}/Katamaran-#{version}.dmg"
   name "Katamaran"
